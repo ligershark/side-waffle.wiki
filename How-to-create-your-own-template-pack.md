@@ -1,0 +1,3 @@
+More details to come here... 
+
+For now checkout the blog post at http://sedodream.com/2013/10/11/SideWaffleHowToCreateYourOwnVSTemplatePack.aspx.
