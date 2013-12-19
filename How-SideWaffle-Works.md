@@ -16,8 +16,8 @@ The build process will be modified in the following ways.
  1. Convert contents under _Snippets_ into snippets in the generated .vsix.
 
 ```
-  <Assets>
-	<Asset Type="Microsoft.VisualStudio.ItemTemplate" Path="Output\ItemTemplates" />
+   <Assets>
+    <Asset Type="Microsoft.VisualStudio.ItemTemplate" Path="Output\ItemTemplates" />
     <Asset Type="Microsoft.VisualStudio.ProjectTemplate" Path="Output\ProjectTemplates" />  
   </Assets>
 ```
