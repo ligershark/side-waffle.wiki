@@ -89,14 +89,16 @@ The console log is limited for brevity and to increase perf. If you have issues 
  - msbuild.d.log
  - msbuild.diag.log
 
-#### Options when invoking ```build-debug.ps1``` ###
+#### Options when invoking build-debug.ps1 ###
 
 There are two optional parameters that ```build-debug.ps1``` supports. They are described below.
 
-```-extraBuildArgs```
+**extraBuildArgs**
+
 Using this parameter you can pass additional parameters to msbuild.exe. You can either pass a single string to be appended, or an array of strings. Here is an example ```.\build-debug.ps1 -extraBuildArgs '/t:demo'```.
 
-```-preventOverridingTargetsPath```
+**preventOverridingTargetsPath**
+
 By default the .targets and tasks path will be updated to the TemplateBuilder source location. If you want to prevent those from being overridden you can use this parameter.
 
 
