@@ -50,7 +50,59 @@ If you are working in VS, building SideWaffle is the same as building any other 
 
 ### Building a Release version of SideWaffle from command line ###
 
-To build SideWaffle from the command line you can use the .cmd file at ```/build.cmd```
+To build SideWaffle from the command line you can use the .cmd file at ```/build.cmd```. This will call msbuild.exe on ```build.proj``` to execute the build process. There are some properties that can be overridden. If you are interested take a look at [build.proj](https://github.com/ligershark/side-waffle/blob/master/build.proj#L8). Here are some important default values.
+
+- Default output dir: ```\OutputRoot\```
+- Default config: ```Release```
+- Default to restore NuGet packages
+
+### Building SideWaffle in "debug" mode ###
+
+If you are working on modifying the build process (which lives in TemplateBuilder) then you'll need to build SideWaffle such that you can override the MSBuild targets and tasks. There is a .ps1 file that will be your friend here.
+
+You can use ```build-debug.ps1``` from the root directory of the project to build SideWaffle in debug mode. 
+
+This script will build SideWaffle with the following customizations.
+
+1. Build the solution in Debug mode (_which includes all templates_)
+1. Override .targets path to point to TemplateBuilder source
+1. Override tasks path to point to output directory of TemplateBuilder source 
+
+
+
+
+#### Environment setup ####
+In order to invoke this script you may need to make two small tweaks to your PS environment, which are.
+
+1. msbuild alias must be defined and pointing to msbuild.exe
+1. TemplateBuilderDevRoot env variable should be defined to point to the template-builder root directory. For example ```$env:TemplateBuilderDevRoot = "C:\Data\mycode\template-builder\"```. ***Note: this must end with a slash \***
+
+The script will override two key MSBuild properties to enable you to consume TemplateBuilder properties.
+
+1. ```TemplateBuilderTargets``` which is declared as ```$templateBuilderTargetsPath = ("{0}tools\ligershark.templates.targets" -f $env:TemplateBuilderDevRoot)```
+1. ```ls-TasksRoot``` which is declared as ```$templateTaskRoot = ("{0}src\LigerShark.TemplateBuilder.Tasks\bin\Debug\" -f $env:TemplateBuilderDevRoot)```
+
+Also make sure to have build the TemplateBuilder solution at least once. By default the script will pickup the assemblies from LigerShark.TemplateBuilder.Tasks\bin\Debug\.
+
+The console log is limited for brevity and to increase perf. If you have issues take a look at the ***build logs*** which will be placed at the following locations.
+
+ - msbuild.d.log
+ - msbuild.diag.log
+
+#### Options when invoking ```build-debug.ps1``` ###
+
+There are two optional parameters that ```build-debug.ps1``` supports. They are described below.
+
+```-extraBuildArgs```
+Using this parameter you can pass additional parameters to msbuild.exe. You can either pass a single string to be appended, or an array of strings. Here is an example ```.\build-debug.ps1 -extraBuildArgs '/t:demo'```.
+
+```-preventOverridingTargetsPath```
+By default the .targets and tasks path will be updated to the TemplateBuilder source location. If you want to prevent those from being overridden you can use this parameter.
+
+
+
+
+
 
 
 
