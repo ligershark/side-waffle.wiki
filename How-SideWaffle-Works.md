@@ -33,7 +33,33 @@ During the build process TemplateBulider will write all of it's files under _obj
 After the .targets file has been imported into the project there is no other special work needed to light up creating templates or snippets. You just have to create the files in the correct folder locations and naming conventions.
 
 ## How to build SideWaffle ##
+Building SideWaffle is pretty simple, there are three options depending on your needs.
+
+- Building SideWaffle in VS
+- Building a Release version of SideWaffle from command line (_preparing for a release for example_)
+- Building SideWaffle in "debug" mode
+
+We will spell out each option below.
+
+***Note: Currently there is a [known issue](https://github.com/ligershark/side-waffle/issues/38) in which you will receive a build failure on the first build (build before package restore). This is caused by the .targets file not being on disk before the build starts.***
+
+### Building SideWaffle in VS ###
+
+If you are working in VS, building SideWaffle is the same as building any other project. You can simply build the solution or project as you normally would. You can switch build configurations as you could any other project as well. If you build in Release mode the templates that start with "_Sample" will be excluded from the generated .vsix.
+
+
+### Building a Release version of SideWaffle from command line ###
+
+To build SideWaffle from the command line you can use the .cmd file at ```/build.cmd```
+
 
 
 
 ***TODO: WORK IN PROGRESS***
+
+
+
+
+
+
+
