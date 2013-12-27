@@ -30,9 +30,9 @@ You'll need to update ```_preprocess.xml``` so that it replaces your namespace v
 </Preprocess>
 ```
 
-You'll need to update the ```_Definitions\_project.vstemplate.xml``` file and ensure that the correct content for the ```File`` attribute on the ```Project``` element was generated. Below is an example of a complete file.
+You'll need to update the ```_Definitions\_project.vstemplate.xml``` file and ensure that the correct content for the ```File``` attribute on the ```Project``` element was generated. Below is an example of a complete file.
 
-*** Note: Make sure to set the Path attribute on TemplateInfo here otherwise the template will never be shown ***
+***Note: Make sure to set the Path attribute on TemplateInfo here otherwise the template will never be shown***
 
 ```
 <VSTemplate Version="3.0.0" xmlns="http://schemas.microsoft.com/developer/vstemplate/2005" Type="Project">
