@@ -61,3 +61,5 @@ You'll need to update the ```_Definitions\_project.vstemplate.xml``` file and en
 ```
 
 After you have made these changes you can party on your project and then when you build the TemplatePack project the project template will be included automatically.
+
+You can find a sample of this in the SideWaffle repo as the ```_SampleProjRef``` project.
