@@ -3,7 +3,9 @@ This doc covers the latest method to create a project template. The experience t
 ## Video on how to create project templates
 Watch this 5 minute video on how to create project templates with SideWaffle.
 
-[![New project dialog with correct template selected](https://raw.github.com/wiki/ligershark/side-waffle/images/sw-project-template-files-it.png/sw-proj-temp-video-icon.png)](http://www.youtube.com/watch?v=BH64h6Elz4o)
+[![New project dialog with correct template selected - http://www.youtube.com/watch?v=BH64h6Elz4o](https://raw.github.com/wiki/ligershark/side-waffle/images/sw-proj-temp-video-icon.png)](http://www.youtube.com/watch?v=BH64h6Elz4o) 
+
+http://www.youtube.com/watch?v=BH64h6Elz4o
 
 ## Docs
 
