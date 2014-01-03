@@ -1,5 +1,12 @@
 This doc covers the latest method to create a project template. The experience to create a project template has significantly changed in December 2013.
 
+## Video on how to create project templates
+Watch this 5 minute video on how to create project templates with SideWaffle.
+
+[![New project dialog with correct template selected](https://raw.github.com/wiki/ligershark/side-waffle/images/sw-project-template-files-it.png/sw-proj-temp-video-icon.png)](http://www.youtube.com/watch?v=BH64h6Elz4o)
+
+## Docs
+
 Steps to add a new project template to SideWaffle
  1. Fork [SideWaffle](https://github.com/ligershark/side-waffle) if you haven't already and open ```SideWaffle.sln```
  1. Copy the project that you want to use as a template under the side-waffle folder
