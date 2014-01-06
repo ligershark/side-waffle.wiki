@@ -1,11 +1,12 @@
-SideWaffle is an open source project which is community driven.
+SideWaffle is an open source project which is community driven that provides two things to the community. A [Visual Studio extension](http://visualstudiogallery.msdn.microsoft.com/a16c2d07-b2e1-4a25-87d9-194f04e7a698) containing many high quality templates and snippets. The other output of SideWaffle is a framework for Visual Studio template authors to simplify creating & maintaining templates.
 
 ## Goals
 
-SideWaffle has two high level goals.
+SideWaffle has the following high level goals.
 
-1. Create a Visual Studio Extension which contains a variety of high quality templates and snippets
-1. Simplify the process of creating and maintaining templates and snippets for template developers
+1. Be the defacto open source project for multi-purpose templates and snippets (_i.e. experts view SideWaffle as a place to contribute their templates_)
+1. Be an extension which end-users view as must have because it simplifies the development process by adding useful templates and snippets
+1. Make it much simpler for other template authors to create their own template packs
 
 ## Visual Studio Extension
 
