@@ -1,5 +1,6 @@
 Welcome to the side-waffle wiki!
 
+* [[What is SideWaffle?]]
 * [[How replacements work]]
 * [[How SideWaffle Works]]
 * [[How to create your-own template pack]]
