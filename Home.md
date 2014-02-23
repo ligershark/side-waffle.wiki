@@ -6,3 +6,4 @@ Welcome to the side-waffle wiki!
 * [[How to create your own template pack]]
 * [[Multi-project template design]]
 * [[How to create a project template]]
+* [[How to use a custom wizard]]
