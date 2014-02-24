@@ -1,6 +1,6 @@
 _TODO: These notes should be improved._
 
-, I've pushed the sample to a new remote branch CustomWizardSample https://github.com/ligershark/side-waffle/tree/CustomWizardSample. Take a look at the commits for details but I had to make the following changes to get a custom wizard to light up in SideWaffle. FYI I had to make changes in the master branch to facilitate this so get latest on master when you start your actual work.
+I've pushed the sample to a new remote branch CustomWizardSample https://github.com/ligershark/side-waffle/tree/CustomWizardSample. Take a look at the commits for details but I had to make the following changes to get a custom wizard to light up in SideWaffle. FYI I had to make changes in the master branch to facilitate this so get latest on master when you start your actual work.
 
  1. Add a new Class Library project to the solution to contain custom wizard code. Implement custom wizard in that project.
 
