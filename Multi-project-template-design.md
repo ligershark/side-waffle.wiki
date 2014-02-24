@@ -1,6 +1,6 @@
 We should have better support for multi-project templates. 
 
-The main issue that we have today is the usage of ```$safeprojectname$```. When there are multiple projects being created the value of ```$safeprojectname$ changes based on the project being created. This makes it difficult (impossible?) to create templates which create multiple projects.
+The main issue that we have today is the usage of ```$safeprojectname$```. When there are multiple projects being created the value of ```$safeprojectname$``` changes based on the project being created. This makes it difficult (impossible?) to create templates which create multiple projects.
 
 # Design
 To solve this we will create a custom wizards which introduces a new template parameter ```$saferootprojectname$```. 
