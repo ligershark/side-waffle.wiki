@@ -1,4 +1,13 @@
-This doc covers the latest method to create a project template. The experience to create a project template has significantly changed in December 2013.
+This doc covers how to create a project template. The experience to create a project template has significantly changed in December 2013.
+
+
+*** 
+
+**_Note: we have a new easier way to create project templates. See the new approach at [[How to create a project template]]_**
+
+***
+
+
 
 ## Video on how to create project templates
 Watch this 5 minute video on how to create project templates with SideWaffle.
