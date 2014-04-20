@@ -3,7 +3,7 @@ This doc covers the latest method to create a project template. The experience t
 ## Video on how to create project templates
 Watch this 5 minute video on how to create project templates with SideWaffle.
 
-[![New project dialog with correct template selected - http://www.youtube.com/watch?v=BH64h6Elz4o](https://raw.github.com/wiki/ligershark/side-waffle/images/sw-proj-temp-video-icon.png)](http://www.youtube.com/watch?v=BH64h6Elz4o) 
+[![New project dialog with correct template selected - https://www.youtube.com/watch?v=z33jOo75CH4&feature=youtu.be](https://raw.github.com/wiki/ligershark/side-waffle/images/sw-proj-temp-video-icon.png)](https://www.youtube.com/watch?v=z33jOo75CH4&feature=youtu.be) 
 
 http://www.youtube.com/watch?v=BH64h6Elz4o
 
@@ -11,10 +11,9 @@ http://www.youtube.com/watch?v=BH64h6Elz4o
 
 Steps to add a new project template to SideWaffle
  1. Fork [SideWaffle](https://github.com/ligershark/side-waffle) if you haven't already and open ```SideWaffle.sln```
- 1. Copy the project that you want to use as a template under the side-waffle folder
- 1. Add the project to the solution
- 1. In the TemplatePack project add a reference the project you just added
- 1. Add the following files to the target project to turn it into a template
+ 1. Add the source project to the solution
+ 1. Right click your VSIX project and select ```Add->Template Reference```
+ 2. Right click your source project and ```Add New Item->Extensibility\SideWaffle Project Template Files```. This adds the following files to the target project to turn it into a template
    1. ```_preprocess.xml``` (_Must be in the root folder, and must define the ```Path``` attribute on ```TemplateInfo```
    1. ```_Definitions\_project.vstemplate.xml```
 
