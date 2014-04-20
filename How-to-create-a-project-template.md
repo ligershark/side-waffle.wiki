@@ -5,7 +5,7 @@ Watch this 5 minute video on how to create project templates with SideWaffle.
 
 [![New project dialog with correct template selected - https://www.youtube.com/watch?v=z33jOo75CH4&feature=youtu.be](https://raw.github.com/wiki/ligershark/side-waffle/images/sw-proj-temp-video-icon.png)](https://www.youtube.com/watch?v=z33jOo75CH4&feature=youtu.be) 
 
-http://www.youtube.com/watch?v=BH64h6Elz4o
+https://www.youtube.com/watch?v=z33jOo75CH4
 
 ## Docs
 
