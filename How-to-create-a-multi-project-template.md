@@ -1,0 +1,1 @@
+See https://github.com/ligershark/side-waffle/blob/master/multi-project-templates.docx?raw=true
