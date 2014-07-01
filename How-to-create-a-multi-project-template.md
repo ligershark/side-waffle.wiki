@@ -6,23 +6,40 @@ I’m going to show you how to create multi-project template. Let’s say we wan
 ### 1. Visual studio template 
 First create a VSIX project.
 
+![](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/step1image1.png)
 
 Then run install-package TemplateBuilder –pre command in Package Manager Console (Tools\NuGet Package Manager\Package Manager Console). You should see following lines in the Manager console:
 
+![](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/step1image2.png)
+
 ### 2. Visual Studio Project structure integration
 Next step is following TemplateBuilder naming convention and creating a folder structure that will be visible in the Visual studio Create New project window. Let’s say we want our template to appear under MultiProjectWaffle section. To do so we need to have following hierarchy.
+
+![](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/step2image1.png)
 
 Here MultiSpecBasic folder is used to keep all the files and projects related to one multi-project template in a separated folder. In other words it will not show up in the Create New project window. 
 
 ### 3. Multi-project solution
 At this step we should create our multi-project solution in the aforementioned MulitSpecBasic folder. To do it just open a new instance of VS and create a new solution with 2 class libraries named Specification and Test. Now we should have a new sub-solution:
 
+![](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/step3image1.png)
+
 And following folder structure:
+
+![](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/step3image2.png)
 
 ### 4. Referencing new folder structure in the template project
 Now we can add the template folder hierarchy to our SpecTemplate project. To do so we need to enable “Show All files” option in the Solution explorer. 
 
+![](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/step4image1.png)
+
+And then include MultiSpecBasic to the project:
+
+![](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/step4image2.png)
+
 Note: Visual Studio will include all the files and subfolder under MultiSpecBasic folder, but we do not need them here. So we will just remove everything below Specification and Tests by choosing “Exclude from project” menu item and will have following structure:
+
+![](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/step4image3.png)
 
 ### 5. Add project item templates
 Now we need to create MyTemplate.vstemplate for each of our template projects. To do so we will go to File Explorer and create a file with that name in the Specification and Tests folders. 
@@ -89,7 +106,11 @@ And Tests\MyTemplate.vstemplate file:
 
 Now we can create C# vs template. Right-click on MultiProjectWaffle folder and add new item – SideWaffle definitions folder (under Extensibility templates). We will just name it MultiSpecBasic so visual studio will not create any subfolder.
 
+![](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/step6image1.png)
+
 Now there will be several vstemplat- files added. In our sample we are going to integrate our new template under C# items. So we will just delete all the other templates except CSharp.vstemplat- and rename it to CSharp.vstemplate.
+
+![](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/step6image2.png)
 
 ### 7. Referencing project templates
 Now edit CSharp.vstemplate to look like following snippet:
@@ -126,7 +147,11 @@ WizardExtension is a special tag that will be used by template builder during te
 ### 8. Adding _preprocess.xml
 So we are almost done. The last step is to add _preprocess.xml to each of the project folders. We will need them under MultiSpecBasic, Specification and Tests folders. Simply right-click each of that folders and add a new item - _preprocess.xml
 
+![](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/step8image1.png)
+
 We will end up with this:
+
+![](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/step8image2.png)
 
 Now we will need to edit those xmls in the following order.
 
@@ -179,6 +204,10 @@ And MultiSpecBasic\Tests\_preprocess.xml
 ### 9. Show me my Multi Waffle template!
 And that is it. Simply build your SpecTemplate project (make sure you put correct template publisher in  source.extension.vsixmanifest file – you can do it by double-clicking that file in the solution explorer and putting correct name under Author edit box) and hit Ctrl+F5 to run experimental VS instance. And here is the magic view you should see: 
 
+![](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/step9image1.png)
+
 And ok button will create our brand new project:
+
+![](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/step9image2.png)
 
 Now you can go to the TemplateProjects.sln in your SpecTemplate\ProjectTemplates\MultiProjectWaffle\MultiSpecBasic folder and modify it to be something more useful – adding new classes, configurations and so on. You do not have to think about updating template files anymore – Template builder will pick up all your changes automatically. You will just need to open SpecTemplate.sln file and rebuild the project to have a new version of SpecTemplate.vsix file. 
