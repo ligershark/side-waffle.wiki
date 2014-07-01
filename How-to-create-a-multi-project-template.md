@@ -28,7 +28,7 @@ Note: Visual Studio will include all the files and subfolder under MultiSpecBasi
 Now we need to create MyTemplate.vstemplate for each of our template projects. To do so we will go to File Explorer and create a file with that name in the Specification and Tests folders. 
 
 In our example we will have Specification\MyTemplate.vstemplate file:
-`
+```xml
 <VSTemplate Version="3.0.0" xmlns="http://schemas.microsoft.com/developer/vstemplate/2005" Type="Project">
   <TemplateData>
     <Name>Your name here</Name>
@@ -55,9 +55,9 @@ In our example we will have Specification\MyTemplate.vstemplate file:
     <FullClassName>TemplateBuilder.ChildWizard</FullClassName>
   </WizardExtension>
 </VSTemplate>
-`
+```
 And Tests\MyTemplate.vstemplate file:
-`
+```xml
 <VSTemplate Version="3.0.0" xmlns="http://schemas.microsoft.com/developer/vstemplate/2005" Type="Project">
   <TemplateData>
     <Name>Your name here</Name>
@@ -84,7 +84,7 @@ And Tests\MyTemplate.vstemplate file:
     <FullClassName>TemplateBuilder.ChildWizard</FullClassName>
   </WizardExtension>
 </VSTemplate>
-`
+```
 ### 6. Add vstemplate definition
 
 Now we can create C# vs template. Right-click on MultiProjectWaffle folder and add new item – SideWaffle definitions folder (under Extensibility templates). We will just name it MultiSpecBasic so visual studio will not create any subfolder.
@@ -132,7 +132,7 @@ Now we will need to edit those xmls in the following order.
 
 MultiSpecBasic\_preprocess.xml
 
-`
+```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <Preprocess>
   <!--
@@ -143,11 +143,12 @@ MultiSpecBasic\_preprocess.xml
   <Replacements Include="*.*" Exclude="*.vstemplate;*.csproj;*.fsproj;*.vbproj;*.jpg;*.png;*.ico;_preprocess.xml;_project.vstemplate.xml">
   </Replacements>
 </Preprocess>
-`
+```
 
 MultiSpecBasic\Specification\_preprocess.xml
 
-`<?xml version="1.0" encoding="utf-8" ?>
+```xml
+<?xml version="1.0" encoding="utf-8" ?>
 <Preprocess>
   <!--
   You can specify the path where this should show up in the
@@ -158,11 +159,11 @@ MultiSpecBasic\Specification\_preprocess.xml
     <add key="ProjectName" value="$saferootprojectname$"/>
   </Replacements>
 </Preprocess>
-`
+```
 
 And MultiSpecBasic\Tests\_preprocess.xml
 
-`
+```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <Preprocess>
   <!--
@@ -174,7 +175,7 @@ And MultiSpecBasic\Tests\_preprocess.xml
     <add key="ProjectName" value="$saferootprojectname$"/>
   </Replacements>
 </Preprocess>
-`
+```
 ### 9. Show me my Multi Waffle template!
 And that is it. Simply build your SpecTemplate project (make sure you put correct template publisher in  source.extension.vsixmanifest file – you can do it by double-clicking that file in the solution explorer and putting correct name under Author edit box) and hit Ctrl+F5 to run experimental VS instance. And here is the magic view you should see: 
 
