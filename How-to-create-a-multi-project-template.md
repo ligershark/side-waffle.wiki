@@ -93,6 +93,7 @@ Now there will be several vstemplat- files added. In our sample we are going to 
 
 ### 7. Referencing project templates
 Now edit CSharp.vstemplate to look like following snippet:
+
 `
 <VSTemplate Version="2.0.0" Type="ProjectGroup"
     xmlns="http://schemas.microsoft.com/developer/vstemplate/2005">
