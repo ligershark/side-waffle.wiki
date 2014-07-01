@@ -94,7 +94,7 @@ Now there will be several vstemplat- files added. In our sample we are going to 
 ### 7. Referencing project templates
 Now edit CSharp.vstemplate to look like following snippet:
 
-`
+```xml
 <VSTemplate Version="2.0.0" Type="ProjectGroup"
     xmlns="http://schemas.microsoft.com/developer/vstemplate/2005">
  
@@ -118,7 +118,7 @@ Now edit CSharp.vstemplate to look like following snippet:
     <FullClassName>TemplateBuilder.RootWizard</FullClassName>
   </WizardExtension>
 </VSTemplate>
-`
+```
 Pay attention to ProjectTemplateLink tags – these are actual links to the project to our new template.
 
 WizardExtension is a special tag that will be used by template builder during template generation process. It should reference RootWizard in the solution template and ChildWizard in the project templates (shown in the previous section). 
