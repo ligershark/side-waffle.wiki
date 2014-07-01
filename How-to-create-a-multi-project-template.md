@@ -1,5 +1,3 @@
-See https://github.com/ligershark/side-waffle/blob/master/multi-project-templates.docx?raw=true
-
 ## Sample Projects
 I’m going to show you how to create multi-project template. Let’s say we want our new template to create a solution with two projects - class library (let’s further call it Specification) and a test library (Tests) which will contain functional tests.  
 
@@ -210,4 +208,7 @@ And ok button will create our brand new project:
 
 ![](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/step9image2.png)
 
-Now you can go to the TemplateProjects.sln in your SpecTemplate\ProjectTemplates\MultiProjectWaffle\MultiSpecBasic folder and modify it to be something more useful – adding new classes, configurations and so on. You do not have to think about updating template files anymore – Template builder will pick up all your changes automatically. You will just need to open SpecTemplate.sln file and rebuild the project to have a new version of SpecTemplate.vsix file. 
+Now you can go to the TemplateProjects.sln in your SpecTemplate\ProjectTemplates\MultiProjectWaffle\MultiSpecBasic folder and modify it to be something more useful – adding new classes, configurations and so on. You do not have to think about updating template files anymore – Template builder will pick up all your changes automatically. You will just need to open SpecTemplate.sln file and rebuild the project to have a new version of SpecTemplate.vsix file.
+
+## Note
+You can download a hard copy of these instructions [here](https://github.com/ligershark/side-waffle/blob/master/multi-project-templates.docx?raw=true).
