@@ -28,7 +28,7 @@ You should always add the item to the root directory of your project. It will cr
 
 You'll need to update ```_preprocess.xml``` so that it replaces your namespace values to use ```$safeprojectname$``` when the template is created and so that you define where the template should be shown in the New Project dialog. Below is an example of a complete file.
 
-```
+```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <Preprocess>
   <TemplateInfo Path="CSharp\Web\Custom\Subcategory"/>
@@ -42,7 +42,7 @@ You'll need to update the ```_Definitions\_project.vstemplate.xml``` file and en
 
 ***Note: Make sure to set the Path attribute on TemplateInfo here otherwise the template will never be shown***
 
-```
+```xml
 <VSTemplate Version="3.0.0" xmlns="http://schemas.microsoft.com/developer/vstemplate/2005" Type="Project">
   <TemplateData>
     <Name>Sample proj from ref</Name>
