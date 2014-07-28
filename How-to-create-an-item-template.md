@@ -1,0 +1,1 @@
+See this great tutorial on how to build an Item Template with SideWaffle http://blogs.endjin.com/2014/07/a-step-by-step-guide-to-developing-visual-studio-item-templates-using-sidewaffle/.
