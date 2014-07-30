@@ -199,7 +199,15 @@ And MultiSpecBasic\Tests\_preprocess.xml
   </Replacements>
 </Preprocess>
 ```
-### 9. Show me my Multi Waffle template!
+
+### 9. Editing the VSIX manifest
+Add the following entry to the `Assets` section of the file `source.extension.vsixmanifest` to ensure the TemplateBuilder assembly is included in our VSIX:
+
+```xml
+<Asset Type="Microsoft.VisualStudio.Assembly" d:Source="File" Path="TemplateBuilder.dll" AssemblyName="TemplateBuilder, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" />
+```
+
+### 10. Show me my Multi Waffle template!
 And that is it. Simply build your SpecTemplate project (make sure you put correct template publisher in  source.extension.vsixmanifest file – you can do it by double-clicking that file in the solution explorer and putting correct name under Author edit box) and hit Ctrl+F5 to run experimental VS instance. And here is the magic view you should see: 
 
 ![](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/step9image1.png)
