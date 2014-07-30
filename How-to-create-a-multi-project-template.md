@@ -6,18 +6,25 @@ First create a VSIX project.
 
 ![](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/step1image1.png)
 
-Then run install-package TemplateBuilder –pre command in Package Manager Console (Tools\NuGet Package Manager\Package Manager Console). You should see following lines in the Manager console:
+Then run `install-package TemplateBuilder –pre` command in Package Manager Console (Tools\NuGet Package Manager\Package Manager Console). You should see following lines in the Manager console:
 
 ![](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/step1image2.png)
 
-### 2. Visual Studio Project structure integration
+### 2. Editing the VSIX manifest
+Add the following entry to the `Assets` section of the file `source.extension.vsixmanifest` to ensure the TemplateBuilder assembly is included in our VSIX:
+
+```xml
+<Asset Type="Microsoft.VisualStudio.Assembly" d:Source="File" Path="TemplateBuilder.dll" AssemblyName="TemplateBuilder, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" />
+```
+
+### 3. Visual Studio Project structure integration
 Next step is following TemplateBuilder naming convention and creating a folder structure that will be visible in the Visual studio Create New project window. Let’s say we want our template to appear under MultiProjectWaffle section. To do so we need to have following hierarchy.
 
 ![](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/step2image1.png)
 
 Here MultiSpecBasic folder is used to keep all the files and projects related to one multi-project template in a separated folder. In other words it will not show up in the Create New project window. 
 
-### 3. Multi-project solution
+### 4. Multi-project solution
 At this step we should create our multi-project solution in the aforementioned MulitSpecBasic folder. To do it just open a new instance of VS and create a new solution with 2 class libraries named Specification and Test. Now we should have a new sub-solution:
 
 ![](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/step3image1.png)
@@ -26,7 +33,7 @@ And following folder structure:
 
 ![](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/step3image2.png)
 
-### 4. Referencing new folder structure in the template project
+### 5. Referencing new folder structure in the template project
 Now we can add the template folder hierarchy to our SpecTemplate project. To do so we need to enable “Show All files” option in the Solution explorer. 
 
 ![](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/step4image1.png)
@@ -39,7 +46,7 @@ Note: Visual Studio will include all the files and subfolder under MultiSpecBasi
 
 ![](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/step4image3.png)
 
-### 5. Add project item templates
+### 6. Add project item templates
 Now we need to create MyTemplate.vstemplate for each of our template projects. To do so we will go to File Explorer and create a file with that name in the Specification and Tests folders. 
 
 In our example we will have Specification\MyTemplate.vstemplate file:
@@ -100,7 +107,7 @@ And Tests\MyTemplate.vstemplate file:
   </WizardExtension>
 </VSTemplate>
 ```
-### 6. Add vstemplate definition
+### 7. Add vstemplate definition
 
 Now we can create C# vs template. Right-click on MultiProjectWaffle folder and add new item – SideWaffle definitions folder (under Extensibility templates). We will just name it MultiSpecBasic so visual studio will not create any subfolder.
 
@@ -110,7 +117,7 @@ Now there will be several vstemplat- files added. In our sample we are going to 
 
 ![](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/step6image2.png)
 
-### 7. Referencing project templates
+### 8. Referencing project templates
 Now edit CSharp.vstemplate to look like following snippet:
 
 ```xml
@@ -142,7 +149,7 @@ Pay attention to ProjectTemplateLink tags – these are actual links to the proj
 
 WizardExtension is a special tag that will be used by template builder during template generation process. It should reference RootWizard in the solution template and ChildWizard in the project templates (shown in the previous section). 
 
-### 8. Adding _preprocess.xml
+### 9. Adding _preprocess.xml
 So we are almost done. The last step is to add _preprocess.xml to each of the project folders. We will need them under MultiSpecBasic, Specification and Tests folders. Simply right-click each of that folders and add a new item - _preprocess.xml
 
 ![](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/step8image1.png)
@@ -198,13 +205,6 @@ And MultiSpecBasic\Tests\_preprocess.xml
     <add key="ProjectName" value="$saferootprojectname$"/>
   </Replacements>
 </Preprocess>
-```
-
-### 9. Editing the VSIX manifest
-Add the following entry to the `Assets` section of the file `source.extension.vsixmanifest` to ensure the TemplateBuilder assembly is included in our VSIX:
-
-```xml
-<Asset Type="Microsoft.VisualStudio.Assembly" d:Source="File" Path="TemplateBuilder.dll" AssemblyName="TemplateBuilder, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" />
 ```
 
 ### 10. Show me my Multi Waffle template!
