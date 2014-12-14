@@ -1,12 +1,5 @@
 In this article, I will show you how to create a project template. 
 
-## Video on how to create project templates
-Watch this 5 minute video on how to create project templates with SideWaffle.
-
-[![New project dialog with correct template selected - https://www.youtube.com/watch?v=z33jOo75CH4&feature=youtu.be](https://raw.github.com/wiki/ligershark/side-waffle/images/sw-proj-temp-video-icon.png)](https://www.youtube.com/watch?v=z33jOo75CH4&feature=youtu.be) 
-
-https://www.youtube.com/watch?v=z33jOo75CH4
-
 ## Docs
 
 Steps to add a new project template to SideWaffle
@@ -71,3 +64,11 @@ You'll need to update the ```_Definitions\_project.vstemplate.xml``` file and en
 After you have made these changes you can party on your project and then when you build the TemplatePack project the project template will be included automatically.
 
 You can find a sample of this in the SideWaffle repo as the ```_SampleProjRef``` project.
+
+## Supplemental Material
+
+Below is a 5 minute video demonstrating how to create a new project template with SideWaffle.
+
+[![New project dialog with correct template selected - https://www.youtube.com/watch?v=z33jOo75CH4&feature=youtu.be](https://raw.github.com/wiki/ligershark/side-waffle/images/sw-proj-temp-video-icon.png)](https://www.youtube.com/watch?v=z33jOo75CH4&feature=youtu.be) 
+
+https://www.youtube.com/watch?v=z33jOo75CH4
