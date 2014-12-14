@@ -1,12 +1,16 @@
 In this article, I will show you how to create a project template. 
 
-## Docs
+### 1. Open SideWaffle in Visual studio
+First, fork [SideWaffle](https://github.com/ligershark/side-waffle) if you haven't already and open ```SideWaffle.sln```
 
-Steps to add a new project template to SideWaffle
- 1. Fork [SideWaffle](https://github.com/ligershark/side-waffle) if you haven't already and open ```SideWaffle.sln```
- 1. Add the source project to the solution
- 1. Right click your VSIX project and select ```Add->Template Reference```
- 2. Right click your source project and ```Add New Item->Extensibility\SideWaffle Project Template Files```. This adds the following files to the target project to turn it into a template
+### 2. Add the project
+Add the source project to the solution
+
+### 3. Create a new Template Reference
+Right click your VSIX project and select ```Add->Template Reference```
+
+### 4. Add the SideWaffle Project Template Files
+Right click your source project and ```Add New Item->Extensibility\SideWaffle Project Template Files```. This adds the following files to the target project to turn it into a template
    1. ```_preprocess.xml``` (_Must be in the root folder, and must define the ```Path``` attribute on ```TemplateInfo```
    1. ```_Definitions\_project.vstemplate.xml```
 
@@ -65,7 +69,7 @@ After you have made these changes you can party on your project and then when yo
 
 You can find a sample of this in the SideWaffle repo as the ```_SampleProjRef``` project.
 
-## Supplemental Material
+### Supplemental Material
 
 Below is a 5 minute video demonstrating how to create a new project template with SideWaffle.
 
