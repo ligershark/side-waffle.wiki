@@ -1,4 +1,4 @@
-In this article, I will show you how to create a project template. 
+In this article, I will show you how to create a project template. This article assumes that you have **BOTH** Visual Studio and the Visual Studio SDK already installed.
 
 ### 1. Let's Get Started
 First, fork [SideWaffle](https://github.com/ligershark/side-waffle) if you haven't already
