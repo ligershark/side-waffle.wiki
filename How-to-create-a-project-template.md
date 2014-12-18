@@ -5,6 +5,8 @@ First, fork [SideWaffle](https://github.com/ligershark/side-waffle) if you haven
 
 ![Fork the project](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/Step_1_fork_the_project.png)
 
+![Open SideWaffle.sln in Visual Studo](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/Step_1_Open_SideWaffle.png)
+
 ### 2. Add the project
 Add the source project to the solution
 
