@@ -1,9 +1,11 @@
 In this article, I will show you how to create a project template. 
 
 ### 1. Let's Get Started
-First, fork [SideWaffle](https://github.com/ligershark/side-waffle) if you haven't already and open ```SideWaffle.sln``` in Visual Studio
+First, fork [SideWaffle](https://github.com/ligershark/side-waffle) if you haven't already
 
 ![Fork the project](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/Step_1_fork_the_project.png)
+
+Now that we have our own copy of SideWaffle, open ```SideWaffle.sln``` in Visual Studio
 
 ![Open SideWaffle.sln in Visual Studo](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/Step_1_Open_SideWaffle.png)
 
