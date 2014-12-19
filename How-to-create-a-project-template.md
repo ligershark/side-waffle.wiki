@@ -9,20 +9,50 @@ Now that we have our own copy of SideWaffle, open ```SideWaffle.sln``` in Visual
 
 ![Open SideWaffle.sln in Visual Studo](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/Step_1_Open_SideWaffle.png)
 
-### 2. Add the project
-Add the source project to the solution
+### 2. Create a VSIX project
+We are going to create a new VSIX project, which is found by going to ```Extensibility->VSIX Project``` in the Add New Project window.
 
-### 3. Create a new Template Reference
-Right click your VSIX project and select ```Add->Template Reference```
+![Add a VSIX project](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/Step_2_Add_project_to_the_solution0.png)
 
-### 4. Add the SideWaffle Project Template Files
+Then run ```install-package TemplateBuilder –pre``` command in Package Manager Console (Tools\NuGet Package Manager\Package Manager Console). You should see following lines in the Manager console:
+
+![Install TemplateBuilder via the Nuget Package Manager Console](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/Step_2_install_templatebuilder.png)
+
+After you see the notification that Template Builder was installed successfully, you will receive a prompt letting you know that the VSIX project had been modified by Nuget. Select Reload All from the options listed.
+
+### 3. Add your project to the solution
+Now that we have our VSIX project, we want to add our project to the solution. In this article, I will be adding a project using the HTML5 Boiler Plate template.
+
+![Add your project to the SideWaffle solution](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/Step_2_Add_project_to_the_solution.png)
+
+### 4. Disable the project from building via Configuration Manager
+Now before we continue any further we want to keep Visual Studio from building any of the projects that we just added. As shown in the image below select Configuration Manager from the drop down menu at the top of the window
+
+![Select Configuration Manager from the drop down menu at the top of the screen](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/Step_4_disable_building_our_project.png)
+
+In the Build column uncheck any projects that you added in the last step. Do this for both the Debug and Release configurations.
+
+![Uncheck the box in the Build column beside the projects you just added](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/Step_4_disable_building_our_project1.png)
+
+### 5. Create a new Template Reference
+Right click on your VSIX project and select ```Add->Add Template Reference (SideWaffle project)```
+
+![Add a template reference to your project](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/Step_3_add_template_reference.png)
+
+In the dialog that appears select the project you added in Step 3
+
+![Select the project you added in Step 3](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/Step_5_create_a_template_reference.png)
+
+After this has completed you will get another dialog box letting you know that the VSIX project has been modified. Once again select Reload All from the options listed
+
+### 6. Add the SideWaffle Project Template Files
 Right click your source project and select ```Add New Item->Extensibility\SideWaffle Project Template Files``` as shown in the image below. You should always add the item to the root directory of your project in order for SideWaffle to create the files in the correct location. This item adds the following files to the target project to turn it into a template:
    * ```_preprocess.xml``` - This file is used to perform file replacements during the template packing process and to override the path where the template is shown in the New Project/Item dialog; This file Must be in the root folder, and must define the ```Path``` attribute on ```TemplateInfo```
    * ```_Definitions\_project.vstemplate.xml``` - This file contains metadata regarding your template. For example the name, description, logo, etc are all found in this file. This file also has a pointer to the project file that you are creating a template out of.
 
 ![New project dialog with correct template selected](https://raw.github.com/wiki/ligershark/side-waffle/images/sw-project-template-files-it.png)
 
-### 5. Updating the _preprocess.xml file
+### 7. Updating the _preprocess.xml file
 You'll need to update ```_preprocess.xml``` so that it replaces your namespace values to use ```$safeprojectname$``` when the template is created and so that you define where the template should be shown in the New Project dialog. The XML below is an example of a very common and simple replacement of the _preprocess.xml file.
 
 ```xml
@@ -56,7 +86,7 @@ Below is another example of the _preprocess.xml file using a more complex replac
 </Preprocess>
 ```
 
-### 5. Updating the _Definitions\_project.vstemplate.xml file
+### 8. Updating the _Definitions\_project.vstemplate.xml file
 You'll need to update the ```_Definitions\_project.vstemplate.xml``` file and ensure that the correct content for the ```File``` attribute on the ```Project``` element was generated. Below is an example of a complete file.
 
 ***Note: Make sure to set the Path attribute on TemplateInfo here otherwise the template will never be shown***
