@@ -87,7 +87,7 @@ Below is another example of the _preprocess.xml file using a more complex replac
 ```
 
 ### 8. Updating the _Definitions\_project.vstemplate.xml file
-You'll need to update the ```_Definitions\_project.vstemplate.xml``` file and ensure that the correct content for the ```File``` attribute on the ```Project``` element was generated. Below is an example of a complete file.
+You'll need to update the ```_Definitions\_project.vstemplate.xml``` file and ensure that the correct content for the ```File``` attribute on the ```Project``` element was generated. It is important that you ensure this value is correct as there have been cases where this has been found to generate an incorrect value. Below is an example of a complete file.
 
 ***Note: Make sure to set the Path attribute on TemplateInfo here otherwise the template will never be shown***
 
