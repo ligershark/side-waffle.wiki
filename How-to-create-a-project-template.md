@@ -121,7 +121,7 @@ After you have made these changes you can party on your project and then when yo
 
 You can find a sample of this in the SideWaffle repo as the ```_SampleProjRef``` project.
 
-If you have any trouble following the instructions found in this article or are unsure about something in your project please create an [issue](https://github.com/ligershark/side-waffle/issues) and we will be happy to assist you with your project.
+If you have any trouble following the instructions found in this article or are unsure about something in your project please [create an issue](https://github.com/ligershark/side-waffle/issues) and we will be happy to assist you with your project.
 
 ### Supplemental Material
 
