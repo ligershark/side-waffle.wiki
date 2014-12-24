@@ -46,11 +46,11 @@ In the dialog that appears select the project you added in Step 3
 After this has completed you will get another dialog box letting you know that the VSIX project has been modified. Once again select Reload All from the options listed
 
 ### 6. Add the SideWaffle Project Template Files
-Right click your source project and select ```Add New Item->Extensibility\SideWaffle Project Template Files``` as shown in the image below. You should always add the item to the root directory of your project in order for SideWaffle to create the files in the correct location. This item adds the following files to the target project to turn it into a template:
+Right click your source project and select ```Add New Item->Extensibility->SideWaffle\SideWaffle Project Template Files``` as shown in the image below. You should always add the item to the root directory of your project in order for SideWaffle to create the files in the correct location. This item adds the following files to the target project to turn it into a template:
    * ```_preprocess.xml``` - This file is used to perform file replacements during the template packing process and to override the path where the template is shown in the New Project/Item dialog; This file Must be in the root folder, and must define the ```Path``` attribute on ```TemplateInfo```
    * ```_Definitions\_project.vstemplate.xml``` - This file contains metadata regarding your template. For example the name, description, logo, etc are all found in this file. This file also has a pointer to the project file that you are creating a template out of.
 
-![New project dialog with correct template selected](https://raw.github.com/wiki/ligershark/side-waffle/images/sw-project-template-files-it.png)
+![New project dialog with correct template selected](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/Step_6_add_the_sidewaffle_template_files.png)
 
 ### 7. Updating the _preprocess.xml file
 You'll need to update ```_preprocess.xml``` so that it replaces your namespace values to use ```$safeprojectname$``` when the template is created and so that you define where the template should be shown in the New Project dialog. The XML below is an example of a very common and simple replacement of the _preprocess.xml file.
