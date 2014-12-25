@@ -134,4 +134,5 @@ Please note that this step is only required if you add/remove/edit a template an
 
 In the root directory of the SideWaffle project you will find ```release-notes.html```. This is where we post the changes to the SideWaffle project since the latest release. You will need to add a corresponding entry to this file before you send a pull request.
 
+### Notes from the development team
 If you have any trouble following the instructions found in this article or are unsure about something in your project please [create an issue](https://github.com/ligershark/side-waffle/issues) and we will be happy to assist you with your project.
