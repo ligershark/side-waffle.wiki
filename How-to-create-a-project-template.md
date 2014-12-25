@@ -1,5 +1,13 @@
 In this article, I will show you how to create a project template. This article assumes that you have **BOTH** [Visual Studio](http://www.visualstudio.com/) and the [Visual Studio SDK](http://www.microsoft.com/en-us/download/details.aspx?id=40758) already installed.
 
+### Step by Step Video
+
+Below is a 5 minute video that shows to create a new project template with SideWaffle. If you missed anything in the video you can find step-by-step instructions beneath the video.
+
+[![New project dialog with correct template selected - https://www.youtube.com/watch?v=z33jOo75CH4&feature=youtu.be](https://raw.github.com/wiki/ligershark/side-waffle/images/sw-proj-temp-video-icon.png)](https://www.youtube.com/watch?v=z33jOo75CH4&feature=youtu.be) 
+
+https://www.youtube.com/watch?v=z33jOo75CH4
+
 ### 1. Let's Get Started
 First, fork [SideWaffle](https://github.com/ligershark/side-waffle) if you haven't already
 
@@ -121,12 +129,9 @@ After you have made these changes you can party on your project and then when yo
 
 You can find a sample of this in the SideWaffle repo as the ```_SampleProjRef``` project.
 
+### 9. Updating the SideWaffle Release Notes **(Optional)**
+Please note that this step is only required if you add/remove/edit a template and/or snippet.
+
+In the root directory of the SideWaffle project you will find ```release-notes.html```. This is where we post the changes to the SideWaffle project since the latest release. You will need to add a corresponding entry to this file before you send a pull request.
+
 If you have any trouble following the instructions found in this article or are unsure about something in your project please [create an issue](https://github.com/ligershark/side-waffle/issues) and we will be happy to assist you with your project.
-
-### Supplemental Material
-
-Below is a 5 minute video demonstrating how to create a new project template with SideWaffle.
-
-[![New project dialog with correct template selected - https://www.youtube.com/watch?v=z33jOo75CH4&feature=youtu.be](https://raw.github.com/wiki/ligershark/side-waffle/images/sw-proj-temp-video-icon.png)](https://www.youtube.com/watch?v=z33jOo75CH4&feature=youtu.be) 
-
-https://www.youtube.com/watch?v=z33jOo75CH4
