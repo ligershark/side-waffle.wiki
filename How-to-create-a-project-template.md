@@ -61,7 +61,21 @@ Right click your source project and select ```Add New Item->Extensibility->SideW
 ![New project dialog with correct template selected](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/Step_6_add_the_sidewaffle_template_files.png)
 
 ### 7. Updating the _preprocess.xml file
-You'll need to update ```_preprocess.xml``` so that it replaces your namespace values to use ```$safeprojectname$``` when the template is created and so that you define where the template should be shown in the New Project dialog. The XML below is an example of a very common and simple replacement of the _preprocess.xml file.
+You'll need to update ```_preprocess.xml``` so that it replaces your namespace values with either ```$safeprojectname$```, ```$guid1$```, or ```$guid5$```. If the file does not contain at least one of these values then you may not be able to debug/run your application. This process should be done automatically when the template is created; however, it is good practice to verify these values before continuing as this defines where the template should be shown in the New Project dialog.  It has been highly recommended by the development team that you do not change the code in your source project to use these values and instead perform the replacements using the ```_preprocess.xml``` file.
+
+While we are working in this file we are going to do one more thing. In the _preprocess.xml file you will see a Replacements element as shown in the line of code below.
+
+```xml
+<Replacements Include="*.*" Exclude="*.vstemplate;*.csproj;*.fsproj;*.vbproj;*.jpg;*.png;*.ico;_preprocess.xml;_project.vstemplate.xml">
+```
+
+We are going to remove value corresponding to your project file. So if your project uses C# you will remove ```*.csproj;``` and if your project uses Visual Basic then you will remove ```*.vbproj;``` from this element. The line of code below is an example of what your line should look like if you added a C# ASP.NET application.
+
+```xml
+<Replacements Include="*.*" Exclude="*.vstemplate;*.fsproj;*.vbproj;*.jpg;*.png;*.ico;_preprocess.xml;_project.vstemplate.xml">
+```
+
+The XML below is an example of a very common and simple replacement of the ```_preprocess.xml``` file.
 
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
