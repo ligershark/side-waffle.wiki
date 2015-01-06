@@ -6,12 +6,7 @@
 
 ***5 minute video***
 
-
 <a href="https://www.youtube.com/watch?v=z33jOo75CH4">![create-proj-templates-video-image.jpg](https://dl.dropboxusercontent.com/u/40134810/SideWaffle/images/create-proj-templates-video-image.jpg)</a>
-
-![ddddddd](https://dl.dropboxusercontent.com/u/40134810/SideWaffle/images/create-proj-templates-video-image.jpg)
-
-<img src="https://dl.dropboxusercontent.com/u/40134810/SideWaffle/images/create-proj-templates-video-image.jpg" />
 
 1. To get started create a new project `File > New Project` using either the Visual Studio Package project template OR the VSIX project template.  The difference between the two is that the Visual Studio Package project will give you the ability to modify the IDE by adding commands or menus, etc and has a nice wizard walkthrough when you create the project to get things set up.  This tutorial assumes we are using the VSIX project template.
 
