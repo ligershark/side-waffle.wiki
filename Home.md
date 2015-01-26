@@ -10,4 +10,4 @@ Welcome to the side-waffle wiki!
 * [[How to create a project template]]
 * [[How to create a project template (old technique)]]
 * [[How to use a custom wizard]]
-* [[Common errors]]
+* [[Common errors and gotchas]]
