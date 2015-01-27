@@ -23,3 +23,44 @@ When the replacements are processed the .csproj file ends up having the followin
 If you do not need to do replacements on the project file, then add *.csproj (_or whatever the extension is for your case_) to the ```Exclude``` list in ```_preprocess.xml```.
 
 You can also make your replacement strings more unique so that there are no conflictions and only the exact lines you intend are replaced.
+
+
+
+
+##Caveats for VSTO project templates
+
+There's a couple of amends required for VSTO projects:
+
+1) **Non-file types** - VSTO projects include a number of references that are interpreted as actual files, which produces a ```Could not copy the file``` build error.  For example:
+```xml
+<ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.5">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.5 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.VSTORuntime.4.0">
+      <Visible>False</Visible>
+      <ProductName>Microsoft Visual Studio 2010 Tools for Office Runtime %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.4.5">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 4.5</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+```  
+
+To ensure that TemplateBuilder sees these items as non-file types you need to add the following to the template-builder.props file under Properties in your VSIX project:
+```xml
+<ItemGroup> 
+	<ls-NonFileTypes Include="BootstrapperPackage"/> 
+  </ItemGroup>
+```
+  
+2) **ProjectExtensions** - Project files can contain an optional [ProjectExtensions element](https://msdn.microsoft.com/en-us/library/ycwcwzs7.aspx) to provide an area that is ignored by MSBuild.  VSTO projects uses this element to include various information about the VSTO host (addin, workbook, worksheet etc.).  TemplateBuilder removes the ```ProjectExtensions``` element by default, so to make sure it's included, you need to add the following element to the ```PropertyGroup``` element to the same file as above (template-builder.props file under Properties in your VSIX project):
+
+```xml
+<ls-enable-remove-proj-extensions>false</ls-enable-remove-proj-extensions>
+```
