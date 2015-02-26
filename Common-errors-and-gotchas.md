@@ -27,7 +27,7 @@ You can also make your replacement strings more unique so that there are no conf
 
 
 
-##Caveats for VSTO project templates
+## Caveats for VSTO project templates
 
 There's a couple of amends required for VSTO projects:
 
@@ -64,3 +64,15 @@ To ensure that TemplateBuilder sees these items as non-file types you need to ad
 ```xml
 <ls-enable-remove-proj-extensions>false</ls-enable-remove-proj-extensions>
 ```
+
+
+
+
+## TemplateBuilder does not add asset tags when installed
+
+When you add the TemplateBuilder nuget package to your project it sometimes will not add the asset tags. Currently, you can workaround around this issue by opening your source.extension.vsixmanifest file and adding the replacing the ```<Assets />``` with the following code:
+```
+<Assets>
+  <Asset Type="Microsoft.VisualStudio.ItemTemplate" Path="Output\ItemTemplates"/>
+  <Asset Type="Microsoft.VisualStudio.ProjectTemplate" Path="Output\ProjectTemplates" />
+</Assets>
