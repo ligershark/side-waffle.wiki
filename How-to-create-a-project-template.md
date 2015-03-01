@@ -22,7 +22,7 @@ We are going to create a new VSIX project, which is found by going to ```Extensi
 
 ![Add a VSIX project](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/Step_2_Add_project_to_the_solution0.png)
 
-Then run ```install-package TemplateBuilder –pre``` command in Package Manager Console (Tools\NuGet Package Manager\Package Manager Console). You should see following lines in the Manager console:
+Then run ```Install-Package TemplateBuilder ``` command in Package Manager Console (Tools\NuGet Package Manager\Package Manager Console). You should see following lines in the Manager console:
 
 ![Install TemplateBuilder via the Nuget Package Manager Console](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/Step_2_install_templatebuilder.png)
 
