@@ -9,16 +9,10 @@ Below is a 5 minute video that shows to create a new project template with SideW
 https://www.youtube.com/watch?v=z33jOo75CH4
 
 ### 1. Let's Get Started
-First, fork [SideWaffle](https://github.com/ligershark/side-waffle) if you haven't already
-
-![Fork the project](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/Step_1_fork_the_project.png)
-
-Now that we have our own copy of SideWaffle, open ```SideWaffle.sln``` in Visual Studio
-
-![Open SideWaffle.sln in Visual Studo](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/Step_1_Open_SideWaffle.png)
+First, install [SideWaffle](http://sidewaffle.com/) if you haven't already.
 
 ### 2. Create a VSIX project
-We are going to create a new VSIX project, which is found by going to ```Extensibility->VSIX Project``` in the Add New Project window.
+Now that we have SideWaffle installed in Visual Studio, we are going to create a new VSIX project by going to ```Extensibility->VSIX Project``` in the Add New Project window.
 
 ![Add a VSIX project](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/Step_2_Add_project_to_the_solution0.png)
 
