@@ -8,6 +8,7 @@ Welcome to the side-waffle wiki!
 * [[How to create a multi-project template]]
 * [[Multi-project template design]]
 * [[How SideWaffle Works]]
+* [[Dynamic templates]]
 * [[How to use a custom wizard]]
 * [[Common errors and gotchas]]
 * [[How to create a project template (old technique)]]
