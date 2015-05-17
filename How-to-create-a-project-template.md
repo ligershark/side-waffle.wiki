@@ -16,17 +16,19 @@ Now that we have SideWaffle installed in Visual Studio, we are going to create a
 
 ![Add a VSIX project](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/Step_2_Add_project_to_the_solution0.png)
 
+After creating your new project, the project's VSIX manifest file will open. We'll need to update the Author and Description fields as these will be what are presented to the developer in the Add New Project window. Save and close the file in order to continue.
+
 ### 3. Add your project to the solution
 Now that we have our VSIX project, we want to add our project to the solution. In this article, I will be adding a project using the HTML5 Boiler Plate template.
 
-![Add your project to the SideWaffle solution](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/Step_2_Add_project_to_the_solution.png)
+![Add your project to the solution](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/Step_2_Add_project_to_the_solution1.png)
 
 ### 4. Disable the project from building via Configuration Manager
 Now before we continue any further we want to keep Visual Studio from building any of the projects that we just added. As shown in the image below select Configuration Manager from the drop down menu at the top of the window
 
 ![Select Configuration Manager from the drop down menu at the top of the screen](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/Step_4_disable_building_our_project.png)
 
-In the Build column uncheck any projects that you added in the last step. Do this for both the Debug and Release configurations.
+In the Build column uncheck any projects that you added in the last step. Repeat this process for both the Debug and Release configurations.
 
 ![Uncheck the box in the Build column beside the projects you just added](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/Step_4_disable_building_our_project1.png)
 
@@ -43,8 +45,6 @@ By adding the Template Reference item template, you just added a three items to 
 
    * ```_preprocess.xml``` - This file is used to perform file replacements during the template packing process and to override the path where the template is shown in the New Project/Item dialog; This file Must be in the root folder, and must define the ```Path``` attribute on ```TemplateInfo```
    * ```_Definitions\_project.vstemplate.xml``` - This file contains metadata regarding your template. For example the name, description, logo, etc are all found in this file. This file also has a pointer to the project file that you are creating a template out of.
-
-![New project dialog with correct template selected](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/Step_6_add_the_sidewaffle_template_files.png)
 
 ### 6. Updating the _preprocess.xml file
 You'll need to update ```_preprocess.xml``` so that it replaces your namespace values with either ```$safeprojectname$```, ```$guid1$```, or ```$guid5$```. If the file does not contain at least one of these values then you may not be able to debug/run your application. This process should be done automatically when the template is created; however, it is good practice to verify these values before continuing as this defines where the template should be shown in the New Project dialog.  It has been highly recommended by the development team that you do not change the code in your source project to use these values and instead perform the replacements using the ```_preprocess.xml``` file.
