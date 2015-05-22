@@ -14,7 +14,7 @@
 
 1. Open up the Package Manager Console and install the prerelease version of the TemplateBuilder package
     ```
-    install-package TemplateBuilder -pre
+    install-package TemplateBuilder
     ```
 
 **Snippet Support**
