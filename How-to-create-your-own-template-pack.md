@@ -1,6 +1,6 @@
 **Prerequisites**
 * Visual Studio SDK for the version of Visual Studio you will be using
-* Side Waffle Template Pack
+* SideWaffle Template Pack
 
 **Create your project**
 
