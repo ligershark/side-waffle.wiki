@@ -11,7 +11,7 @@ In an effort make developing templates easier, we have recently been working on 
 
 1. Let's Get Started
 
-    First, install [SideWaffle](http://sidewaffle.com/) if you haven't already.
+    First, install [SideWaffle](https://www.dropbox.com/s/bkjrtcmrvmzn9qx/TemplatePack.vsix?dl=0) if you haven't already.
 
 2. Create your git repository.
 
