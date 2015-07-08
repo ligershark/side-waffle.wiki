@@ -1,5 +1,5 @@
 ## Sample Projects
-I’m going to show you how to create multi-project template. Let’s say we want our new template to create a solution with two projects - class library (let’s further call it Specification) and a test library (Tests) which will contain functional tests.  
+I’m going to show you how to create a multi-project template. For my template I want to have a class library (let’s further call it Specification) and a test library (Tests). To do this we will have to create a solution then add these two projects.  
 
 ### 1. Visual studio template 
 First create a VSIX project.
