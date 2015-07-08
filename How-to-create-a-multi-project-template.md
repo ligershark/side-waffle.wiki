@@ -18,7 +18,7 @@ Add the following entry to the `Assets` section of the file `source.extension.vs
 ```
 
 ### 3. Visual Studio Project structure integration
-Next step is following TemplateBuilder naming convention and creating a folder structure that will be visible in the Visual studio Create New project window. Let’s say we want our template to appear under MultiProjectWaffle section. To do so we need to have following hierarchy.
+Next step is following TemplateBuilder naming convention and creating a folder structure that will be visible in the Visual Studio "Add New Project" dialog. Let’s say we want our template to appear under MultiProjectWaffle section. To do so we need to have following hierarchy.
 
 ![](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/step2image1.png)
 
