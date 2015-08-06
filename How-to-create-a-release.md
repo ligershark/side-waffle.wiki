@@ -5,3 +5,5 @@ Due to the upcoming changes in the new website, we will be using the releases fe
     * In the first release I made I took the release notes for the new release and put them as bullets in the message body. **Note:** We can continue to do that or we can just pull the release notes from the attachments. It doesn't matter which option we do because either way we go we still have to parse the release notes on the website so that's readable.
     * In addition to adding the release notes as an attachment, we also add the template-report.xml and the TemplatePack.vsix files as attachments.
 
+***Note: the files that are uploaded to github should come from [appveyor artifacts](https://ci.appveyor.com/project/sayedihashimi/side-waffle/build/artifacts).***
+
