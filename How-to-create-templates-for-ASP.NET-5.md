@@ -59,4 +59,4 @@
 </Preprocess>
 ```
 
-For a full example project you can refer to [ASP.NET MVC Boilerplate](https://github.com/RehanSaeed/ASP.NET-MVC-Boilerplate).
+For a full example project you can refer to the [xUnit project template](https://github.com/ligershark/side-waffle/tree/master/Project%20Templates/xUnitTestProject) or [ASP.NET MVC Boilerplate](https://github.com/RehanSaeed/ASP.NET-MVC-Boilerplate).
