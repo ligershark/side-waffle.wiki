@@ -4,7 +4,7 @@ Welcome to the side-waffle wiki!
 * [[How to create a project template]]
 * [[How to create your own template pack]]
 * [[How replacements work]]
-* [[How to create templates for ASP.NET vNext]]
+* [[How to create templates for ASP.NET 5]]
 * [[How to create a multi-project template]]
 * [[Multi-project template design]]
 * [[How SideWaffle Works]]
