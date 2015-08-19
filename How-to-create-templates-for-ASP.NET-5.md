@@ -40,7 +40,7 @@
 
 4. Modify your _preprocess.vstemplate.xml file like so:
 
-```
+```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <Preprocess>
   <!--
