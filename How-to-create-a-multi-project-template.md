@@ -6,7 +6,7 @@ First create a VSIX project.
 
 ![](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/step1image1.png)
 
-Then run `install-package TemplateBuilder –pre` command in Package Manager Console (Tools\NuGet Package Manager\Package Manager Console). You should see following lines in the Manager console:
+Then run `install-package TemplateBuilder` command in Package Manager Console (Tools\NuGet Package Manager\Package Manager Console). You should see following lines in the Manager console:
 
 ![](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/step1image2.png)
 
