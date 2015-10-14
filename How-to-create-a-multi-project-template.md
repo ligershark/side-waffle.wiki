@@ -11,7 +11,7 @@ Then run `install-package TemplateBuilder –pre` command in Package Manager Con
 ![](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/step1image2.png)
 
 Now open the file ```Properties\template-builder.props```.
-Below the line starting with <ls-TemplateSubFolder>, add the following line:
+Below the line starting with ```<ls-TemplateSubFolder>```, add the following line:
 ```<ls-ProjectTemplateZipRootFolder>ProjectTemplates\</ls-ProjectTemplateZipRootFolder> ```
 
 Without this new line, the template doesn't show up in the New Project dialog.
