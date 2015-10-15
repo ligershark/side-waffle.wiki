@@ -38,6 +38,8 @@
 </VSTemplate>
 ```
 
+Note: the `Project` element should *not* have a `TargetFileName` attribute in this case.
+
 4. Modify your _preprocess.vstemplate.xml file like so:
 
 ```xml
