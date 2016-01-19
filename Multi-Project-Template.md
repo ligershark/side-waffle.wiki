@@ -1,1 +1,0 @@
-As I have gone through these steps in VS 2015, it does not work. Sidewaffle makes so complicate to understand the ProjectTemplateLink how does it happen 
