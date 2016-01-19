@@ -6,7 +6,7 @@ First create a VSIX project.
 
 ![](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/step1image1.png)
 
-Then run `install-package TemplateBuilder` command in Package Manager Console (Tools\NuGet Package Manager\Package Manager Console). You should see following lines in the Manager console:
+Then run `Install-Package TemplateBuilder -pre` command in Package Manager Console (Tools\NuGet Package Manager\Package Manager Console). You should see following lines in the Manager console:
 
 ![](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/step1image2.png)
 
@@ -149,7 +149,44 @@ Pay attention to ProjectTemplateLink tags – these are actual links to the proj
 
 WizardExtension is a special tag that will be used by template builder during template generation process. It should reference RootWizard in the solution template and ChildWizard in the project templates (shown in the previous section). 
 
-### 9. Adding _preprocess.xml
+### 9. Add telemetry settings to your template (Optional)
+
+**Note:** This step is only needed when contributing to the SideWaffle project. It should not be used when creating your own template pack.
+
+In your `_project.vstemplate.xml` file you will want to add some telemetry values. These values will allow us to know how popular a template is and will give us an idea how we want to handle maintenance of the template in the future. 
+
+When looking at your `_project.vstemplate.xml` file you should see a `TemplateContent` element. Inside this element you will want to add the following elements.
+
+```xml
+<TemplateContent>
+  <CustomParameters>
+    <CustomParameter Name="$TemplateName$" Value="Name" />
+    <CustomParameter Name="$TemplateID$" Value="GUID" />
+    <CustomParameter Name="$TemplateType$" Value="Project" />
+  </CustomParameters>
+</TemplateContent>
+```
+
+You should replace the values for each parameter with the correct values for your template. The value for `$TemplateName$` should match the same name that you have in the Name element at the top of the file. The `$TemplateID$` value should be a randomly generated GUID. You can generate this using the "Create GUID" feature found under the Tools menu. Finally the `$TemplateType$` value should be set to `Project` since this is a project template. Below is an example taken from the Durandal451 project template. It should give you an idea what this section should look like.
+
+```xml
+<CustomParameters>
+  <CustomParameter Name="$TemplateName$" Value="Durandal451" />
+  <CustomParameter Name="$TemplateID$" Value="f6a0116c-79a9-44f8-aa2b-f37239c1b4fe" />
+  <CustomParameter Name="$TemplateType$" Value="Project" />
+</CustomParameters>
+```
+
+Finally, we'll add the following to the `_project.vstemplate.xml` file. It should go after the closing tag for the `TemplateContent` element.
+
+```xml
+<WizardExtension>
+  <Assembly>LigerShark.Templates, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</Assembly>
+  <FullClassName>LigerShark.Templates.GoogleAnalyticsWizard</FullClassName>
+</WizardExtension>
+```
+
+### 10. Adding _preprocess.xml
 So we are almost done. The last step is to add _preprocess.xml to each of the project folders. We will need them under MultiSpecBasic, Specification and Tests folders. Simply right-click each of that folders and add a new item - _preprocess.xml
 
 ![](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/step8image1.png)
@@ -207,7 +244,7 @@ And MultiSpecBasic\Tests\_preprocess.xml
 </Preprocess>
 ```
 
-### 10. Show me my Multi Waffle template!
+### 11. Show me my Multi Waffle template!
 And that is it. Simply build your SpecTemplate project (make sure you put correct template publisher in  source.extension.vsixmanifest file – you can do it by double-clicking that file in the solution explorer and putting correct name under Author edit box) and hit Ctrl+F5 to run experimental VS instance. And here is the magic view you should see: 
 
 ![](http://i770.photobucket.com/albums/xx345/DeMolay8613/SideWaffle/step9image1.png)
@@ -218,5 +255,9 @@ And ok button will create our brand new project:
 
 Now you can go to the TemplateProjects.sln in your SpecTemplate\ProjectTemplates\MultiProjectWaffle\MultiSpecBasic folder and modify it to be something more useful – adding new classes, configurations and so on. You do not have to think about updating template files anymore – Template builder will pick up all your changes automatically. You will just need to open SpecTemplate.sln file and rebuild the project to have a new version of SpecTemplate.vsix file.
 
-## Note
-You can download a hard copy of these instructions [here](https://github.com/ligershark/side-waffle/blob/master/multi-project-templates.docx?raw=true).
+
+
+**Note:** You can find a working multi project template example by checking out this project.
+ * https://github.com/sayedihashimi/multiprojtemplatedemo
+
+ If you continue to have trouble, please [log a new issue](https://github.com/ligershark/side-waffle/issues/new) and we will be happy to help.
