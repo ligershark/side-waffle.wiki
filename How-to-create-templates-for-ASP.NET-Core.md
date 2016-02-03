@@ -3,7 +3,7 @@
 3. Select your template project and click on ok. If you receive an error "Did not find new element [...]", simply ignore it.
 4. Modify your _project.vstemplate.xml file like so:
 
-```
+```xml
 <VSTemplate Version="3.0.0" xmlns="http://schemas.microsoft.com/developer/vstemplate/2005" Type="Project">
   <TemplateData>
     <Name>Project Template Name</Name>
