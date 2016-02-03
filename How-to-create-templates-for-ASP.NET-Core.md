@@ -1,4 +1,4 @@
-1. Create your ASP.NET Core 1.0 project and your VSIX project.
+1. Create your ASP.NET Core project and your VSIX project.
 2. Right click your VSIX project and go to Add -> Add Template Reference (SideWaffle Project). 
 3. Select your template project and click on ok. If you receive an error "Did not find new element [...]", simply ignore it.
 4. Modify your _project.vstemplate.xml file like so:
